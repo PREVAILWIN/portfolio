@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Prevail Oladipo portfolio</title>
+<meta name="claude:search" content="Portfolio and resume of Prevail Oladipo, a UI/UX and graphic designer in Ilorin, Nigeria. It shows app and website designs (Roomify Lagos, Oratora, a naira banking app, an eBook store, Eduk8) and event flyers, followed by experience, education and contact details. Bright yellow and teal page with phone mockups and a swipeable screen gallery.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Poppins:wght@500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#052a33);--ink:light-dark(#08303a,#f2fafb);--soft:light-dark(#3f5c64,#b6d0d6);--line:light-dark(#d5e0e3,#1d4b57);--hero:light-dark(#fdb913,#05647a);--heroink:light-dark(#08303a,#fff);--btn:light-dark(#08303a,#fdb913);--btnink:light-dark(#fff,#08303a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Lato,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(38px,5.2vw,52px)}h2{font-size:clamp(32px,4vw,44px)}h3{font-size:22px;letter-spacing:-.01em;line-height:1.25}
+p{margin:0;max-width:62ch}img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:6px}
+.in{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+section{padding-block:clamp(56px,8vw,104px)}
+.soft{color:var(--soft)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;background:var(--btn);color:var(--btnink);font-weight:700;text-decoration:none}
+.btn.o{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+/* hero */
+header{background:var(--hero);color:var(--heroink);overflow:hidden}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;padding-top:14px;font-weight:700}
+nav b{margin-right:auto;font:600 18px Poppins,sans-serif}nav a{text-decoration:none;display:flex;align-items:center;min-height:44px}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:center;min-height:580px}
+.hero .t{display:grid;gap:20px;padding-block:40px}.hero p{font-size:19px;max-width:38ch}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.fan{position:relative;height:580px}
+.ph{border:8px solid #0b1518;border-radius:36px;overflow:hidden;background:#fff;box-shadow:0 18px 40px #0003}
+.fan .ph{position:absolute;width:44%;max-width:250px;left:50%;top:70px;translate:-50% 0}
+.fan .ph:nth-child(1){transform:translate(-70%,60px) rotate(-11deg)}.fan .ph:nth-child(2){transform:translate(70%,60px) rotate(11deg)}
+/* projects */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:36px}
+.head div{display:grid;gap:8px}
+.round{border-radius:20px;overflow:hidden}
+.split{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.split>div{display:grid;gap:16px}
+ul{margin:0;padding-left:1.1em;display:grid;gap:8px}
+.bar{display:flex;align-items:center;gap:10px;margin:44px 0 16px}.bar h3{margin-right:auto}
+.bar button{width:48px;height:48px;border-radius:50%;border:2px solid currentColor;background:none;color:inherit;font-size:20px;cursor:pointer}
+.scr{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 18px}
+.scr figure{flex:0 0 min(250px,68vw);scroll-snap-align:start}
+figure{margin:0}figcaption{margin-top:12px;color:var(--soft);font-size:15px;line-height:1.4}
+.scr .ph{box-shadow:none;border-width:6px;border-radius:32px}
+.or{background:#d9f7de;color:#07331a}.or .soft{color:#2c5a3d}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.or .round{box-shadow:0 14px 40px #07331a22}.or figcaption{color:#2c5a3d}
+.card{border-radius:24px;overflow:hidden}
+.stage{display:flex;justify-content:center;gap:6%;height:clamp(330px,40vw,500px);padding:44px 8% 0;overflow:hidden}
+.stage .ph{width:44%;max-width:230px;align-self:flex-start}.stage .ph+.ph{margin-top:52px}
+.sq{background:#0b9b2b}.sv{background:#4b3fa8}
+.cap{padding-top:20px;display:grid;gap:8px}
+.ed{background:#0c1a3d;color:#fff}.ed .soft{color:#c3cdea}
+.lap{position:relative;padding-bottom:9%}.lap .a{width:82%}.lap .b{position:absolute;right:0;bottom:0;width:52%;box-shadow:0 18px 44px #0008;border-radius:14px;overflow:hidden}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.three .round{border:1px solid var(--line)}
+.tf{grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-bottom:40px}
+/* resume */
+.cv{border-top:1px solid var(--line)}
+.cvg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px clamp(32px,6vw,88px);margin-top:40px}
+.cvg>div{display:grid;gap:40px;align-content:start}.cvg h3{margin-bottom:16px}
+dl{margin:0;display:grid;gap:18px}dt{font-weight:700}dd{margin:0;color:var(--soft)}
+footer{background:var(--hero);color:var(--heroink);padding-block:clamp(56px,8vw,96px)}footer .in{display:grid;gap:20px;justify-items:start}footer p a{display:inline-block;padding-block:9px;overflow-wrap:anywhere}
+@media(max-width:820px){.hero,.head,.split,.tf,.cvg{grid-template-columns:minmax(0,1fr)}.hero{gap:0}.hero .t{padding-bottom:0}.fan{height:400px}.fan .ph{top:44px;max-width:200px}.ed .split>div:first-child{order:2}}
+@media(max-width:620px){.two,.three{grid-template-columns:minmax(0,1fr)}nav b{width:100%}nav{gap:0 20px}.ph{border-width:6px;border-radius:26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="in">
+<nav aria-label="Sections"><b>Prevail Oladipo</b><a href="#work">UI/UX</a><a href="#graphics">Graphics</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div class="t"><h1>UI/UX and graphic designer in Ilorin, Nigeria</h1>
+<p>I design mobile apps, websites and event graphics. I have been designing since January 2022, including as Design Lead for GDG on Campus at Kwara State University. Every design on this page is my own work.</p>
+<p>Most of these designs are from 2022 to 2024. My recent work will be added soon.</p>
+<div class="row"><a class="btn" href="#work">See my work</a><a class="btn o" href="#contact">Contact me</a></div></div>
+<div class="fan"><div class="ph"><img src="img/r-question.jpg" alt="Roomify question about cleanliness"></div><div class="ph"><img src="img/r-detail.jpg" alt="Roomify apartment details"></div><div class="ph"><img src="img/r-feed.jpg" alt="Roomify home feed of flats in Lagos"></div></div>
+</div></div></header>
+<main>
+<section id="work"><div class="in">
+<div class="head"><div><h2>Roomify Lagos</h2><p class="soft">Mobile app for finding a home and a roommate</p></div>
+<p>Sharing a flat in Lagos means trusting a stranger with your home. Roomify asks about habits before it shows people and places, so a match rests on more than rent.</p></div>
+<div class="split"><div class="round"><img src="img/r-mock.jpg" alt="Three phones showing the Roomify splash, verified users and home feed screens"></div>
+<div><h3>What the design covers</h3><ul><li>More than 40 screens, from sign-up to chat</li><li>A lifestyle questionnaire on cleanliness, guests, smoking and noise</li><li>Listings with monthly rent, deposit, amenities and a map</li><li>A style guide for type, colour and components</li></ul></div></div>
+<div class="bar"><h3>Through the app</h3><button id="prev" aria-label="Previous screens">←</button><button id="next" aria-label="Next screens">→</button></div>
+<div class="scr" id="scr" tabindex="0" role="group" aria-label="Roomify screens"></div>
+</div></section>
+
+<section class="or"><div class="in">
+<div class="head"><div><h2>Oratora</h2><p class="soft">Website for an AI speech coach</p></div>
+<p>An eight-page site that explains a technical product in three plain steps: record a talk, see the analysis, then improve. Pricing is shown in naira and dollars.</p></div>
+<div class="two"><figure><div class="round"><img loading="lazy" src="img/o-hero.jpg" alt="Oratora how it works page, record step"></div><figcaption>How it works: recording a talk</figcaption></figure>
+<figure><div class="round"><img loading="lazy" src="img/o-analyze.jpg" alt="Oratora analysis cards"></div><figcaption>How it works: clarity, tone, body language and structure</figcaption></figure></div>
+</div></section>
+
+<section><div class="in two">
+<div><div class="card stage sq"><div class="ph"><img loading="lazy" src="img/bank.jpg" alt="Banking app home with naira balance"></div><div class="ph"><img loading="lazy" src="img/notif.jpg" alt="Banking app notifications"></div></div>
+<div class="cap"><h3>Banking app</h3><p class="soft">Home and notifications for a naira account. Alerts are sorted into activities, updates and transactions.</p></div></div>
+<div><div class="card stage sv"><div class="ph"><img loading="lazy" src="img/bookb.jpg" alt="eBook store home in violet"></div><div class="ph"><img loading="lazy" src="img/booka.jpg" alt="eBook store home in green"></div></div>
+<div class="cap"><h3>eBook store app</h3><p class="soft">One home screen explored in two colour themes, with search, offers and best sellers up front.</p></div></div>
+</div></section>
+
+<section class="ed"><div class="in split">
+<div class="lap"><div class="a round"><img loading="lazy" src="img/e-landing.jpg" alt="Eduk8 landing page"></div><div class="b"><img loading="lazy" src="img/e-dash.jpg" alt="Eduk8 school admin dashboard"></div></div>
+<div><h2>Eduk8</h2><p class="soft">Landing page and admin dashboard for a school grading platform</p><p>The landing page introduces the product to schools. The dashboard gives an administrator student numbers, teacher numbers, average grade and result trends on one screen.</p></div>
+</div></section>
+
+<section id="graphics"><div class="in">
+<div class="head"><div><h2>Graphic design</h2><p class="soft">Event and social media graphics</p></div><p>Announcements for Google Developer Groups on Campus, Kwara State University, made for Instagram, Facebook and X.</p></div>
+<div class="split tf"><div class="round"><img loading="lazy" src="img/g-techfest.jpg" alt="TechFest 25 graphic with rounded lettering and an illustrated monitor"></div>
+<div><h3>TechFest’25</h3><p>Rounded lettering and an illustrated monitor in Google’s four colours, on a quiet dark grid that keeps the event name in front.</p><p class="soft">The set also has a light version and an “Anticipate” teaser.</p></div></div>
+<div class="three"><figure><div class="round"><img loading="lazy" src="img/g-bootcamp.jpg" alt="Bootcamp 25 flyer"></div><figcaption>Bootcamp’25 teaser</figcaption></figure>
+<figure><div class="round"><img loading="lazy" src="img/g-techchill.jpg" alt="Info Session and Tech and Chill flyer"></div><figcaption>Info Session + Tech &amp; Chill, April 2025</figcaption></figure>
+<figure><div class="round"><img loading="lazy" src="img/g-newyear.jpg" alt="Happy New Year 2025 graphic"></div><figcaption>New Year greeting, 2025</figcaption></figure></div>
+</div></section>
+
+<section class="cv" id="resume"><div class="in"><h2>Resume</h2>
+<div class="cvg"><div><div><h3>Experience</h3><dl>
+<div><dt>Social Media Manager, Straight Green Card</dt><dd>October 2026 to present</dd></div>
+<div><dt>Design Lead, GDG on Campus KWASU</dt><dd>Event and social media graphics for the campus developer community</dd></div>
+<div><dt>Academic Director, NSBS KWASU</dt><dd>2025/26 session</dd></div>
+<div><dt>Media volunteer</dt><dd>UNILORIN AI Summit 1.0, CareerFest 2025 and DevFest 2025</dd></div></dl></div>
+<div><h3>Education</h3><dl><div><dt>B.Sc. Biochemistry, Kwara State University</dt><dd>2022 to 2026. Second Class Upper, 4.24/5.00</dd></div></dl></div></div>
+<div><div><h3>What I do</h3><ul><li>Mobile app design</li><li>Website and dashboard design</li><li>Style guides and components</li><li>Flyers and social media graphics</li></ul></div>
+<div><h3>Main tool</h3><p>Figma</p></div><div><h3>Languages</h3><p>English and Yoruba, both fluent</p></div><div><h3>Award</h3><p>Scholar of the Year, June 2026</p></div></div></div>
+</div></section></main>
+<footer id="contact"><div class="in"><h2>Have a project in mind?</h2><p>Send me an email with what you are making and when you need it.</p>
+<a class="btn" href="mailto:prevailoladipo@gmail.com">Email me</a>
+<p>prevailoladipo@gmail.com<br><a href="https://www.linkedin.com/in/prevail-oladipo-70b9b542b">LinkedIn</a> &nbsp; <a href="https://github.com/PREVAILWIN">GitHub</a></p></div></footer>
+<script>{
+const S=[['splash','Splash'],['walk1','Introduction'],['question','Lifestyle question'],['budget','Budget'],['feed','Home feed'],['filter','Filters'],['detail','Listing details'],['chat','Chat'],['profile','Profile'],['addpost','Posting a room']];
+const s=document.getElementById('scr');
+s.innerHTML=S.map(([f,t])=>`<figure><div class="ph"><img src="img/r-${f}.jpg" alt="Roomify ${t.toLowerCase()} screen"></div><figcaption>${t}</figcaption></figure>`).join('');
+const go=d=>s.scrollBy({left:d*(s.firstChild.offsetWidth+22)*2,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+document.getElementById('prev').onclick=()=>go(-1);document.getElementById('next').onclick=()=>go(1);
+s.onkeydown=e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();go(e.key=='ArrowRight'?1:-1)}};
+}</script></body></html>
