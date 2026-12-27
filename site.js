@@ -4,6 +4,8 @@ const clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
 // opening curtain waits for the type and portrait, 1.2s at most
 const me=document.querySelector('.me'),wait=t=>new Promise(f=>setTimeout(f,t));
 Promise.race([Promise.all([me?me.decode().catch(()=>0):0,document.fonts.ready]),wait(1200)]).then(()=>root.classList.add('go'));
+// Contact scrolls down without changing the page address
+$('a[href="#contact"]').forEach(a=>a.onclick=e=>{e.preventDefault();const f=document.getElementById('contact');f.tabIndex=-1;f.focus({preventScroll:true});f.scrollIntoView({behavior:calm?'auto':'smooth'})});
 // enlarge a design
 const d=document.getElementById('dl');
 if(d){const i=d.querySelector('img');$('.z').forEach(b=>b.onclick=()=>{const m=b.querySelector('img');i.src=m.src;i.alt=m.alt;d.showModal()});d.onclick=e=>{if(e.target!=i)d.close()}}

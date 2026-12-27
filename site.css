@@ -86,7 +86,7 @@ nav a:hover,nav a[aria-current]:not(:first-child){text-decoration:underline;text
 .cv>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:4px 40px;padding-block:24px;border-top:1px solid var(--line)}
 .cv dt{color:#4b4f6e}.cv b{display:block;font:400 clamp(23px,2vw,29px)/1.2 var(--d);margin-bottom:4px}
 /* footer */
-footer .in{display:grid;gap:32px;justify-items:start;padding-block:clamp(72px,9vw,144px) 40px}footer h2{color:var(--sky);font-size:clamp(52px,10vw,152px)}
+footer:focus{outline:0}footer .in{display:grid;gap:32px;justify-items:start;padding-block:clamp(72px,9vw,144px) 40px}footer h2{color:var(--sky);font-size:clamp(52px,10vw,152px)}
 .mail{font:400 clamp(24px,4vw,60px)/1.15 var(--d);letter-spacing:-.02em;text-decoration-thickness:.05em;overflow-wrap:anywhere;padding-block:10px}
 footer .row{gap:0 28px;margin-top:16px}footer .row a{display:inline-flex;align-items:center;min-height:44px}
 dialog{border:0;padding:0;background:none;max-width:none;max-height:none;width:100vw;height:100dvh}dialog[open]{display:grid;place-items:center}dialog::backdrop{background:#0d1030f2}

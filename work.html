@@ -5,7 +5,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap">
 <link rel="stylesheet" href="site.css">
-<script>{const c=document.documentElement.classList;try{if(!sessionStorage.seen){sessionStorage.seen=1;c.add('first')}}catch(e){}}</script></head>
+<script>{const n=(performance.getEntriesByType('navigation')[0]||{}).type,re=n=='reload',own=document.referrer.startsWith(location.origin+'/');
+// a refresh, or an address saved with #contact on the end, opens at the top; Back keeps its place
+if(re||(n!='back_forward'&&!own&&location.hash=='#contact')){history.scrollRestoration='manual';if(location.hash)history.replaceState(null,'',location.pathname+location.search);let up=1;for(const e of['wheel','touchstart','keydown','pointerdown'])addEventListener(e,()=>up=0,{once:true,passive:true});const top=()=>up&&scrollTo({top:0,behavior:'instant'});addEventListener('DOMContentLoaded',top);addEventListener('load',()=>{top();requestAnimationFrame(top);setTimeout(top,120)});addEventListener('pagehide',()=>history.scrollRestoration='auto')}
+const c=document.documentElement.classList;try{if(!sessionStorage.seen){sessionStorage.seen=1;c.add('first')}}catch(e){}}</script></head>
 <body><div class="cover" aria-hidden="true"></div>
 
 <header class="sky ph0"><div class="in"><nav aria-label="Main"><a href="index.html">Prevail Oladipo</a><a href="work.html" aria-current=page>Work</a><a href="graphics.html">Graphics</a><a href="about.html">About</a><a href="#contact">Contact</a></nav><div class="hd"><h1>Work</h1><p class="lead">Seven app and website designs. Two of them have pages of their own.</p></div>

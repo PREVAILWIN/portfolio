@@ -5,7 +5,10 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Young+Serif&display=swap">
 <link rel="stylesheet" href="site.css">
-<script>{const c=document.documentElement.classList;try{if(!sessionStorage.seen){sessionStorage.seen=1;c.add('first')}}catch(e){}try{if(document.createElement('canvas').getContext('webgl2'))c.add('gl')}catch(e){}}</script></head>
+<script>{const n=(performance.getEntriesByType('navigation')[0]||{}).type,re=n=='reload',own=document.referrer.startsWith(location.origin+'/');
+// a refresh, or an address saved with #contact on the end, opens at the top; Back keeps its place
+if(re||(n!='back_forward'&&!own&&location.hash=='#contact')){history.scrollRestoration='manual';if(location.hash)history.replaceState(null,'',location.pathname+location.search);let up=1;for(const e of['wheel','touchstart','keydown','pointerdown'])addEventListener(e,()=>up=0,{once:true,passive:true});const top=()=>up&&scrollTo({top:0,behavior:'instant'});addEventListener('DOMContentLoaded',top);addEventListener('load',()=>{top();requestAnimationFrame(top);setTimeout(top,120)});addEventListener('pagehide',()=>history.scrollRestoration='auto')}
+const c=document.documentElement.classList;try{if(!sessionStorage.seen){sessionStorage.seen=1;c.add('first')}}catch(e){}try{if(document.createElement('canvas').getContext('webgl2'))c.add('gl')}catch(e){}}</script></head>
 <body><div class="cover" aria-hidden="true"></div>
 
 <header class="hero sky"><div class="in"><nav aria-label="Main"><a href="index.html" aria-current=page>Prevail Oladipo</a><a href="work.html">Work</a><a href="graphics.html">Graphics</a><a href="about.html">About</a><a href="#contact">Contact</a></nav>
@@ -24,7 +27,7 @@
 <a class="t n" href="work.html#books" style="background:#4b3fa8;color:#fff"><h3>eBook store</h3><p>One home screen in two colour themes.</p><div class="du"><div class="p"><img src="img/bookb.jpg" width="640" height="1387" alt="eBook store in violet" loading=lazy></div><div class="p"><img src="img/booka.jpg" width="640" height="1387" alt="eBook store in green" loading=lazy></div></div></a>
 <a class="t" href="work.html#eduk8" style="background:#0b1740;color:#fff"><h3>Eduk8</h3><p>A landing page and dashboard for a school grading platform.</p><div class="im"><img src="img/e-dash.jpg" width="1200" height="843" alt="Eduk8 school dashboard" loading=lazy></div></a>
 </div></div></section>
-<section class="ink b"><div class="in"><div class="top" style="margin:0"><h2>Graphic design</h2><p>Event graphics for Google Developer Groups on Campus, Kwara State University, where I am Design Lead, plus flyers and science illustrations. Some recent pieces were made with AI help, and they are marked on the graphics page.</p></div></div>
+<section class="ink b"><div class="in"><div class="top" style="margin:0"><h2>Graphic design</h2><p>Event graphics for Google Developer Groups on Campus, Kwara State University, where I am Design Lead, plus flyers and science illustrations.</p></div></div>
 <div class="rows" aria-hidden="true"><div><img src="img/g-techfest.jpg" width="1000" height="1000" alt="" loading=lazy><img src="img/g-china1.jpg" width="1200" height="1230" alt="" loading=lazy><img src="img/a-feb.jpg" width="900" height="910" alt="" loading=lazy><img src="img/g-chow.jpg" width="1000" height="1250" alt="" loading=lazy><img src="img/g-bootcamp.jpg" width="900" height="904" alt="" loading=lazy><img src="img/a-deer.jpg" width="900" height="1125" alt="" loading=lazy></div><div><img src="img/a-arte.jpg" width="900" height="1125" alt="" loading=lazy><img src="img/g-techchill.jpg" width="900" height="900" alt="" loading=lazy><img src="img/g-china2.jpg" width="1200" height="1240" alt="" loading=lazy><img src="img/a-jan.jpg" width="900" height="910" alt="" loading=lazy><img src="img/a-disease.jpg" width="900" height="1125" alt="" loading=lazy><img src="img/b-post.jpg" width="900" height="900" alt="" loading=lazy></div></div>
 <div class="in"><a class="btn" href="graphics.html">See all graphics</a></div></section>
 </main>
