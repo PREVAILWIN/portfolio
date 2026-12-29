@@ -101,7 +101,7 @@ dialog button{position:fixed;top:16px;right:16px;min-height:48px;padding:0 22px;
 .me{position:static;translate:none;width:min(100%,430px);margin:20px auto 0}
 .gl .pin .tx{align-content:start;gap:14px;padding-block:36px}.gl .still .tx{padding-top:124px}.pin .tx>*{max-width:none}.gl .stage{height:200vh}
 .facts,.g2,.g3{grid-template-columns:minmax(0,1fr)}.ab .g,.cv>div{grid-template-columns:minmax(0,1fr)}.ab .w{padding-bottom:20px}.ab img{justify-self:center;width:min(100%,430px)}
-.p{border-width:4px;border-radius:20px}.p img{border-radius:16px}.trio{gap:12px}.trio figcaption{font-size:14px}.t.w{aspect-ratio:4/5}.t.w img{height:100%;object-fit:cover;object-position:70% 50%}}
+.g3.car{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.p{border-width:4px;border-radius:20px}.p img{border-radius:16px}.trio{gap:12px}.trio figcaption{font-size:14px}.t.w{aspect-ratio:4/5}.t.w img{height:100%;object-fit:cover;object-position:70% 50%}}
 /* opening curtain and page change, both 0.7s */
 .cover{display:none}.first .cover{display:block;position:fixed;inset:0;z-index:50;background:var(--blue);pointer-events:none;animation:lift .7s cubic-bezier(.76,0,.18,1) 1.6s both}
 .first.go .cover{animation:lift2 .7s cubic-bezier(.76,0,.18,1) both}.first.go .big{animation:rise .7s cubic-bezier(.16,.8,.24,1) both}.first.go .me{animation:settle .7s cubic-bezier(.16,.8,.24,1) both}
