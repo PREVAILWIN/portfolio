@@ -9,6 +9,14 @@ $('a[href="#contact"]').forEach(a=>a.onclick=e=>{e.preventDefault();const f=docu
 // enlarge a design
 const d=document.getElementById('dl');
 if(d){const i=d.querySelector('img');$('.z').forEach(b=>b.onclick=()=>{const m=b.querySelector('img');i.src=m.src;i.alt=m.alt;d.showModal()});d.onclick=e=>{if(e.target!=i)d.close()}}
+// motion pieces play while on screen; selecting one pauses or plays it
+const vs=$('.v').map(b=>({b,v:b.querySelector('video'),want:!calm,seen:false}));
+if(vs.length){const sync=c=>{if(c.want&&c.seen)c.v.play().catch(()=>0);else c.v.pause()};
+  const vo=new IntersectionObserver(es=>es.forEach(e=>{const c=vs.find(c=>c.b===e.target);c.seen=e.isIntersecting;sync(c)}),{threshold:.25});
+  vs.forEach(c=>{const s=()=>{const on=!c.v.paused;c.b.classList.toggle('on',on);c.b.setAttribute('aria-label',(on?'Pause: ':'Play: ')+c.b.dataset.alt)};
+    c.v.addEventListener('play',s);c.v.addEventListener('pause',s);c.b.onclick=()=>{c.want=c.v.paused;c.seen=true;sync(c)};vo.observe(c.b)})}
+// background loop plays only while its band is on screen, never with reduced motion
+if(!calm)$('.bgv').forEach(v=>new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?v.play().catch(()=>0):v.pause())).observe(v));
 if(!calm){
   // screens lean back in space and settle flat as they reach the middle
   const spring=(k=90,c=19)=>({x:0,v:0,to:0,step(h){this.v+=((this.to-this.x)*k-this.v*c)*h;this.x+=this.v*h}});
