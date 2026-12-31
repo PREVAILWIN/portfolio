@@ -75,7 +75,7 @@ nav a:hover,nav a[aria-current]:not(:first-child){text-decoration:underline;text
 .ch>div:first-child{display:grid;gap:22px;align-content:start;position:sticky;top:72px;height:max-content}
 .ch h2{font-size:clamp(36px,4.3vw,64px)}
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,32px);align-items:start}.trio figure:nth-child(2){margin-top:clamp(0px,5vw,76px)}.trio figure:nth-child(3){margin-top:clamp(0px,10vw,152px)}
-.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.4vw,36px)}
+.lead3{margin-bottom:clamp(20px,2.4vw,36px)}.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.4vw,36px)}
 .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.4vw,36px);align-items:start}
 .g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.7vw,24px)}
 .mt{margin-top:clamp(20px,2.4vw,36px)}.mt2{margin-top:clamp(56px,7vw,104px)}
